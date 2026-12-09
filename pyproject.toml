@@ -6,8 +6,8 @@ requires = ["setuptools >= 61.0", "setuptools_scm >= 8", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "keyrings.codeartifact"
-description = "Automatically retrieve credentials for AWS CodeArtifact."
+name = "bai.keyrings.codeartifact"
+description = "Automatically retrieve credentials for AWS CodeArtifact (BrightAI fork of keyrings.codeartifact)."
 dynamic = ["version", "dependencies", "optional-dependencies"]
 keywords = ["aws", "codeartifact", "keyring"]
 license-files = [ "LICENSE" ]
@@ -15,6 +15,7 @@ requires-python = ">= 3.9"
 readme = "README.md"
 authors = [
   { name = "Joshua M. Keyes", email = "joshua.michael.keyes@gmail.com" },
+  { name = "Pepe Barbe" },
 ]
 classifiers = [
   "Development Status :: 4 - Beta",
@@ -24,9 +25,10 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/jmkeyes/keyrings.codeartifact"
-Issues = "https://github.com/jmkeyes/keyrings.codeartifact/issues"
-Repository = "https://github.com/jmkeyes/keyrings.codeartifact.git"
+Homepage = "https://github.com/elventear/keyrings.codeartifact"
+Issues = "https://github.com/elventear/keyrings.codeartifact/issues"
+Repository = "https://github.com/elventear/keyrings.codeartifact.git"
+Upstream = "https://github.com/jmkeyes/keyrings.codeartifact"
 
 [project.entry-points."keyring.backends"]
 AWS-CodeArtifact = "keyrings.codeartifact"

@@ -5,12 +5,17 @@ The `keyrings.codeartifact` package provides authentication for publishing and c
 PyPi repository hosted on [AWS CodeArtifact](https://aws.amazon.com/codeartifact/); it contains an extension to the
 [keyring](https://pypi.org/project/keyring/) library that will automatically inject a time-limited access token.
 
+> **Fork notice:** this is a fork of [jmkeyes/keyrings.codeartifact](https://github.com/jmkeyes/keyrings.codeartifact)
+> published as `bai.keyrings.codeartifact`, including changes not yet merged upstream
+> ([PR #6](https://github.com/jmkeyes/keyrings.codeartifact/pull/6)). It installs the same `keyrings.codeartifact`
+> module, so it is a drop-in replacement and **must not be installed alongside** the upstream package.
+
 Installation
 ------------
-To install this package, install the "keyrings.codeartifact" package using `pip`:
+To install this package, install the "bai.keyrings.codeartifact" package using `pip`:
 
 ```
-pip install keyrings.codeartifact
+pip install bai.keyrings.codeartifact
 ```
 
 Usage
